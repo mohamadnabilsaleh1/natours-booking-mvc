@@ -58,7 +58,8 @@ project-root/
 │── routes/ # Express route definitions
 │── utils/ # Helper functions (email, error handling)
 │── public/ # Static assets
-│── views/ # Pug templates (if using SSR)
+│── views/ # 
+Pug templates (if using SSR)
 │── app.js # Main Express app
 │── server.js # Entry point
 │── config.env # Environment variables
@@ -67,6 +68,7 @@ project-root/
 ---
 
 ## ⚙️ Installation
+
 
 1. Clone the repo:
    ```bash
